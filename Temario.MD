@@ -1,0 +1,46 @@
+# Temas para la certificacion DP-900
+---
+- ## Descripcion de conceptos de datos basicos (25 - 30 %)
+  - ### Descripcion de las formas de representar datos
+    - Descripcion de las caracteristicas de datos estructurados.
+    - Descripcion de las caracteristicas de datos semiestructurados.
+    - Descripcion de las caracteristicas de datos no estruturados.
+  - ### Identificacion de las opciones de almacenamiento de datos
+    - Descripcion de los formatos comunes para los archivos de datos.
+    - Descripcion de los tipo de bases de datos.
+  - ### Descripcion de las cargas de trabajo de datos comunes
+    - Descripcion de las caracteristicas de las cargas de trabajo transaccionales.
+    - Descripcion de las caracterisitcas de las cargas de trabajo analiticas.
+  - ### Identificacion de los roles y responsabilidades para las cargas de trabajo de datos
+    - Descripcion de las responsabilidades de los administradores de base de datos.
+    - Descripcion de las responsabilidades de los ingeniero de datos.
+    - Descripcion de las responsabilidades de los analistas de datos.
+- ## Identificacion de consideraciones para datos relacionales en azure (20 - 25 %)
+  - ### Descripcion de los conceptos relacionales
+    - Identificacion de las caracteristicas de los datos relacionales.
+    - Descripcion de la normalizacion y por que se usa.
+    - Identificacion de instruciones comunes del lenguaje de consulta estructurado (SQL).
+    - Identificacion de objetos de base de datos comunes.
+  - ### Descripcion de azure data services relacional
+    - Describir la familia de productos de Azure SQL, como Azure SQL Database, Azure SQL Managed Instance y SQL Server en Azure Virtual Machines.
+    - Identificacion de los servicios de base de datos de Azure para sistemas de base de datos de codigo abierto.
+- ## Descripcion de consideraciones para trabajar con datos no relaciones en azure (15 - 20 %)
+  - ### Descripcion de las funcionalidades de Azure Storage
+    - Descripcion de Azure Blob Storage.
+    - Descripcion de Azure File Storage.
+    - Descripcion de Azure Table Storage.
+  - ### Descripcion de las funcionalidades y caracteristicas de Azure Cosmos DB
+    - Identificacion de casos de uso para Azure Cosmo DB.
+    - Describir las API de Azure Cosmos DB.
+- ## Descripcion de una carga de trabajo de analisis en azure (25 - 30 %)
+  - ### Descripcion de los elementos comunes del analisis a gran escala
+    - Descripcion de las consideraciones para la ingesta y el procesamiento de datos.
+    - Descripcion de las opciones de los almacenes de datos analiticos.
+    - Describir los servicios en la nube de microsoft para el analisis a gran escala, incluidos Azure Databricks y Microsoft Fabric.
+  - ### Descripcion de la consideracion para el analisis de datos en tiempo real
+    - Diferencia entre los datos de streaming y por lotes.
+    - Identificacion de los servicios en la nube de Microsoft para el analisis en tiempo real.
+  - ### Descripcion de la visualizacion de datos en Microsoft Power BI
+    - Identificacion de las funcionalidades de Power BI.
+    - Descripcion de las caracteristicas de los modelos de datos en Power BI.
+    - Identificacion de las visualizaciones adecuadas para los datos.
